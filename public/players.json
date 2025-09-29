@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "img": "https://i.ibb.co.com/BKZfjbtY/download.jpg",
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "country": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "rating": 95,
+    "price": 1200 
+  },
+  {
+    "id": 2,
+    "img": "https://i.ibb.co.com/hJw2H5kS/images.jpg",
+    "name": "Rohit Sharma",
+    "role": "Batsman",
+    "country": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Off break",
+    "rating": 92,
+    "price": 1100
+  },
+  {
+    "id": 3,
+    "img": "https://i.ibb.co.com/rfLJCbfY/images-smith.jpg",
+    "name": "Steve Smith",
+    "role": "Batsman",
+    "country": "Australia",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Leg break",
+    "rating": 90,
+    "price": 1050
+  },
+  {
+    "id": 4,
+    "img": "https://i.ibb.co.com/dsBHVBRr/images-1.jpg",
+    "name": "David Warner",
+    "role": "Batsman",
+    "country": "Australia",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg spin",
+    "rating": 89,
+    "price": 1000
+  },
+  {
+    "id": 5,
+    "img": "https://i.ibb.co.com/k2FV6mGR/images-2.jpg",
+    "name": "Joe Root",
+    "role": "Batsman",
+    "country": "England",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "rating": 91,
+    "price": 1150
+  },
+  {
+    "id": 6,
+    "img": "https://i.ibb.co.com/YTfcwb3D/images-3.jpg",
+    "name": "Kane Williamson",
+    "role": "Batsman",
+    "country": "New Zealand",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "rating": 93,
+    "price": 1180
+  },
+  {
+    "id": 7,
+    "img": "https://i.ibb.co.com/N2WJfWY0/images-4.jpg",
+    "name": "Ben Stokes",
+    "role": "All-rounder",
+    "country": "England",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "rating": 88,
+    "price": 950
+  },
+  {
+    "id": 8,
+    "img": "https://i.ibb.co.com/RpmnCcdw/download-1.jpg",
+    "name": "Shakib Al Hasan",
+    "role": "All-rounder",
+    "country": "Bangladesh",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "rating": 87,
+    "price": 940
+  },
+  {
+    "id": 9,
+    "img": "https://i.ibb.co.com/3yZxryq1/images-5.jpg",
+    "name": "Rashid Khan",
+    "role": "Bowler",
+    "country": "Afghanistan",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg spin",
+    "rating": 90,
+    "price": 1020
+  },
+  {
+    "id": 10,
+    "img": "https://i.ibb.co.com/23QMcGzL/download-2.jpg",
+    "name": "Jasprit Bumrah",
+    "role": "Bowler",
+    "country": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "rating": 92,
+    "price": 1080
+  },
+  {
+    "id": 11,
+    "img": "https://i.ibb.co.com/r2GpKmkG/download-3.jpg",
+    "name": "Trent Boult",
+    "role": "Bowler",
+    "country": "New Zealand",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "rating": 89,
+    "price": 990
+  },
+  {
+    "id": 12,
+    "img": "https://i.ibb.co.com/FqgxcnP4/download-4.jpg",
+    "name": "Shaheen Afridi",
+    "role": "Bowler",
+    "country": "Pakistan",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "rating": 91,
+    "price": 1040
+  }
+]
